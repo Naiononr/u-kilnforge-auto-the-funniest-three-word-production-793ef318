@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision one: three alert words, one fainting database.
+# Revision two: the cache went down out of solidarity.
 # The Funniest Three-Word Production Outage Alert — make.fun entry by @nai-one.
 # The program holds a small field of original candidate texts, grades
 # each one against the contest's published brief (required elements,
